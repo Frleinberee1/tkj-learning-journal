@@ -61,26 +61,28 @@ Tren Lanjutan & Keamanan Dasar
 Cloud Computing, IoT (Internet of Thing) Mulai melihat penerapannya di kehidupan sehari-hari—seperti penyimpanan/layanan daring ( Cloud, E-mail ) dan perangkat terhubung (smart home, smart watering).
 - Keamanan Dasar: Catatan penting bahwa sejak awal jaringan perlu keamanan dasar untuk melindungi privasi dan integritas data.
 
-Cerita & Suasana:menurutku gampang karena ngafalinnya tinggal pan itu personal atau pribadi lan local mro meatauetro atau kota dan wan itu wide atau benua)*
+Cerita & Suasana:menurutku gampang karena ngafalinnya tinggal pan itu personal atau pribadi lan local metro atau kota dan wan itu wide atau benua)
 
 ---
 
-## 3. Rabu, 12 Agustus 2026 — Media Jaringan: Jalur Fisik (Kabel) vs Nirkabel
-Setelah tahu skala jaringannya, pertemuan tanggal 12 Agustus mengupas **media jaringan**—saluran fisik maupun nonfisik untuk mengirim data antarperangkat. Pemilihan media ini sangat menentukan **kecepatan**, **jangkauan**, **biaya**, dan **kendala** jaringan secara keseluruhan.
+12 Agustus 2026 
+Media Jaringan: Jalur Fisik (Kabel) vs Nirkabel
+Setelah tahu skala jaringannya, pertemuan tanggal 12 Agustus mengupas media jaringan saluran fisik maupun nonfisik untuk mengirim data antarperangkat. Pemilihan media ini sangat menentukan kecepatan, jangkauan, biaya, dan kendala jaringan secara keseluruhan.
 
-### Media Kabel (*Wired*)
-- ***Twisted Pair Cable*:**
-  - **UTP (*Unshielded Twisted Pair*):** Paling umum dipakai di LAN, murah, mudah dipasang, dengan kecepatan hingga 10 Gbps dan jangkauan efektif sekitar **100 meter per segmen** untuk LAN gedung.
-  - **STP (*Shielded Twisted Pair*):** Dilengkapi pelindung logam sehingga lebih tahan terhadap gangguan/interferensi elektromagnetik.
-- **Kabel Koaksial:** Memiliki konduktor tembaga inti, lapisan isolator, dan pelindung logam anyaman agar tahan gangguan sinyal. Di catatan tertera gambaran *Thick Coax* (hingga sekitar 500 m) dan *Thin Coax* (sekitar 185 m, serta pemakaian kabel *broadband* modern).
-- **Fiber Optik:** Mengirimkan data dalam bentuk **cahaya** melalui serat kaca atau plastik; kecepatannya bisa mencapai ratusan Mbps/tinggi, tidak terpengaruh interferensi elektromagnetik, dan jauh lebih aman dari penyadapan—meski punya tantangan biaya, kerentanan fisik/kerapuhan, serta butuh penanganan/teknisi yang tepat.
+Media Kabel (wired)
+- Twisted Pair Cable:
 
-### Media Nirkabel (*Wireless*)
-- Memanfaatkan gelombang elektromagnetik tanpa kabel fisik:
-  - **Wi-Fi** & **Bluetooth** (standar WPAN **IEEE 802.15**).
-  - **Infrared (IrDA):** Jarak sangat pendek, memerlukan garis pandang langsung (*line of sight*) antarperangkat, dan kini jarang dipakai.
-  - **Microwave:** Komunikasi *point-to-point* jarak jauh menggunakan gelombang frekuensi tinggi sebagai *backbone* telekomunikasi antar-lokasi/menara BTS.
-  - **Satelit:** Menjangkau area luas hingga permukaan bumi (seperti orbit **LEO** dan **GEO**).
+- UTP (Unshielded Twisted Pair): Paling umum dipakai di LAN, murah, mudah dipasang, dengan kecepatan hingga 10 Gbps dan jangkauan efektif sekitar 100 meter per segmen untuk LAN gedung.
+
+- STP (Shielded Twisted Pair):Dilengkapi pelindung logam sehingga lebih tahan terhadap gangguan/interferensi elektromagnetik.
+- Kabel Koaksial: Memiliki konduktor tembaga inti, lapisan isolator, dan pelindung logam anyaman agar tahan gangguan sinyal. Di catatan tertera gambaran Thick Coax (hingga sekitar 500 m) dan Thin Coax (sekitar 185 m, serta pemakaian kabel broadband modern).
+
+- Fiber Optik:Mengirimkan data dalam bentuk cahaya melalui serat kaca atau plastik; kecepatannya bisa mencapai ratusan Mbps/tinggi, tidak terpengaruh interferensi elektromagnetik, dan jauh lebih aman dari penyadapan—meski punya tantangan biaya, kerentanan fisik/kerapuhan, serta butuh penanganan/teknisi yang tepat.
+
+Media Nirkabel (Wireless), memanfaatkan gelombang elektromagnetik tanpa kabel fisik
+  - Wi-Fi & Bluetooth (standar WPAN IEEE 802.15).
+  - Infrared (IrDA): Jarak sangat pendek, memerlukan garis pandang langsung (line of sight) antarperangkat, dan kini jarang dipakai.
+  - Microwave: Komunikasi point-to-point gelombang jauh menggunakan gelombang frekuensi tinggi sebagai ntar-lokasielekomunikasi antar-lokasi/menMenjangkau - **Satelit:** Menjangkau area luas hingga permukaan bumi (seperti orbit **LEO** dan **GEO**).
 
 > **Cerita & Suasana (12 Agustus 2026):** ... *takjub dengan fiber optic like who created that masterpiece using glass that very fragile but mind blowing*
 ---
