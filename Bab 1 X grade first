@@ -9,7 +9,7 @@ Hari itu kami diminta mengisi Padlet online tentang:
 
 Salah satu hal yang kutuliskan untuk rencana setelah lulus SMK adalah menuju kepolisian siber. Meski detailnya masih bertumbuh seiring waktu, niat awal itu terasa seperti titik mula yang bikin belajar jaringan jadi punya makna lebih.
 
-Cerita & Catatan Belajar Bab 1
+Cerita & Catatan Belajar
 Saat mulai mengenal dasar jaringan di Bab 1, rasanya antusias karena memang ini tujuanku masuk smk jurusan ini, minat dan niatku tinggi, tapi temanku terlihat kurang antusias. 
 Hal yang langsung terasa nyambung dengan bayangan dunia siber/jaringan: ketika guruku bilang ada kakak kelas yg diterima mabes polri siber walau dia pakai kacamata (minus) 
 Hal yang sempat bikin bingung: well my teacher mentioned a lot so of course I was confused especially when he add setting mikrotik di laptop yg ada banyak client terus harus disambungin gitu. 
@@ -42,7 +42,8 @@ Di pertemuan pertama bulan September ini, pembahasan mulai menyentuh konsep lapi
   4. Transport: Pengiriman paket data antaraplikasi (mengenal protokol TCP dan UDP).
   5. Session: Pengendalian dan pengelolaan sesi komunikasi/koneksi.
   6. Presentation: Pengaturan format data, enkripsi, dan kompresi.
-  7. Application: Antarmuka langsung antara perangkat lunak/aplikasi dengan jaringan.
+  7. Application: Antarmuka langsung antara perangkat lunak/aplikasi dengan jaringan
+
 - Model TCP/IP: Ringkasan lapisan praktis yang terdiri dari Network Access, Internet, Transport, dan Application.
 
 K3LH, Akses Materi, Jenis Jaringan & Tren Modern serta akses materi kelas (`s.id/web-tkj`), lalu berlanjut ke struktur jaringan dan cakupan wilayahnya:
@@ -66,6 +67,7 @@ Cerita & Suasana:menurutku gampang karena ngafalinnya tinggal pan itu personal a
 ---
 
 12 Agustus 2026 
+Presentasi Layer Jaringan
 Media Jaringan: Jalur Fisik (Kabel) vs Nirkabel
 Setelah tahu skala jaringannya, pertemuan tanggal 12 Agustus mengupas media jaringan saluran fisik maupun nonfisik untuk mengirim data antarperangkat. Pemilihan media ini sangat menentukan kecepatan, jangkauan, biaya, dan kendala jaringan secara keseluruhan.
 
@@ -75,6 +77,7 @@ Media Kabel (wired)
 - UTP (Unshielded Twisted Pair): Paling umum dipakai di LAN, murah, mudah dipasang, dengan kecepatan hingga 10 Gbps dan jangkauan efektif sekitar 100 meter per segmen untuk LAN gedung.
 
 - STP (Shielded Twisted Pair):Dilengkapi pelindung logam sehingga lebih tahan terhadap gangguan/interferensi elektromagnetik.
+
 - Kabel Koaksial: Memiliki konduktor tembaga inti, lapisan isolator, dan pelindung logam anyaman agar tahan gangguan sinyal. Di catatan tertera gambaran Thick Coax (hingga sekitar 500 m) dan Thin Coax (sekitar 185 m, serta pemakaian kabel broadband modern).
 
 - Fiber Optik:Mengirimkan data dalam bentuk cahaya melalui serat kaca atau plastik; kecepatannya bisa mencapai ratusan Mbps/tinggi, tidak terpengaruh interferensi elektromagnetik, dan jauh lebih aman dari penyadapan—meski punya tantangan biaya, kerentanan fisik/kerapuhan, serta butuh penanganan/teknisi yang tepat.
@@ -82,37 +85,37 @@ Media Kabel (wired)
 Media Nirkabel (Wireless), memanfaatkan gelombang elektromagnetik tanpa kabel fisik
   - Wi-Fi & Bluetooth (standar WPAN IEEE 802.15).
   - Infrared (IrDA): Jarak sangat pendek, memerlukan garis pandang langsung (line of sight) antarperangkat, dan kini jarang dipakai.
-  - Microwave: Komunikasi point-to-point gelombang jauh menggunakan gelombang frekuensi tinggi sebagai ntar-lokasielekomunikasi antar-lokasi/menMenjangkau - **Satelit:** Menjangkau area luas hingga permukaan bumi (seperti orbit **LEO** dan **GEO**).
+  - Microwave: Komunikasi point-to-point gelombang jauh menggunakan gelombang frekuensi tinggi
+-Satelit: Menjangkau area luas hingga permukaan bumi (seperti orbit LEO dan GEO).
 
-> **Cerita & Suasana (12 Agustus 2026):** ... *takjub dengan fiber optic like who created that masterpiece using glass that very fragile but mind blowing*
----
-
-## 4. Rabu, 19 Agustus 2026 — Perangkat Keras, Pengalamatan Awal & Menghidupkan LAN
-Masuk ke pertemuan tanggal 19 Agustus, pembahasan terasa makin dekat dengan praktik nyata di lapangan: mengenal perangkat jaringan, membedakan alamat perangkat, serta alur menghidupkan jaringan lokal (LAN).
-
-### Perangkat & Identitas dalam Jaringan
-- **MAC Address (NIC):** Alamat fisik perangkat yang bersifat bawaan/tidak diubah begitu saja.
-- **IP Address:** Alamat logis perangkat dalam jaringan (bisa diatur secara *static* maupun *dynamic* melalui **DHCP**).
-- **Perangkat Penghubung:** Mengenal fungsi **Switch** (menghubungkan perangkat dalam satu LAN secara efisien), **Router** (menghubungkan jaringan/subnet berbeda dan mengarahkan rute paket data), **Access Point (AP)**, **Modem** (mengubah sinyal analog dari penyedia layanan menjadi sinyal digital untuk perangkat jaringan, seperti ONT/DSL/USB), **Repeater**, dan **Bridge**.
-
-### Alur Menghidupkan LAN
-1. **Instalasi Fisik (*Hardware*):** Menyiapkan kabel UTP, memasang konektor **RJ45**, dan menguji konektivitas/urutan jalur menggunakan **LAN tester**.
-2. **Konfigurasi ICS (*Internet Connection Sharing*):** Mengatur pembagian koneksi jaringan.
-3. **Distribusi Alamat IP:** Memastikan perangkat dalam jaringan mendapatkan pengalamatan IP yang sesuai agar bisa saling terhubung.
-
-> **Cerita & Suasana (19 Agustus 2026):** ... *(Mudah untuk menghafal mac dan upaya, Mac ibarat NIK dan ip itu alamat)*
+Cerita & Suasana :
+Takjub dengan fiber optic like who created that masterpiece using glass that very fragile but mind blowing, dan sayangnya ga presentasi karena dinilai monoton (cuma perwakilan) 
 
 ---
 
-## 5. Rabu, 26 Agustus 2026 — Susunan Warna Kabel UTP (*Straight* & *Cross*)
-Pertemuan terakhir di bulan Agustus pada tanggal 26 Agustus mengasah ketelitian di kabel **UTP**—memahami perbedaan fungsi kabel *straight* dan *cross* beserta urutan 8 warnanya.
+Rabu, 19 Agustus 2026
+Perangkat Keras, Pengalamatan Awal & Menghidupkan LAN
+Pangkat & Identitas dalam Jaringan
+-MAC Address (NIC): Alamat fisik perangkat yang bersifat bawaan/tidak diubah begitu saja.
+- IP Address: Alamat logis perangkat dalam jaringan (bisa diatur secara Static maupun dynamic melalui DHCP).
+- Perangkat Penghubung: Mengenal fungsi Switch (menghubungkan perangkat dalam satu LAN secara efisien), Router (menghubungkan jaringan/subnet berbeda dan mengarahkan rute paket data), Access Point (AP), Modem  (mengubah sinyal analog dari penyedia layanan menjadi sinyal digital untuk perangkat jaringan, seperti ONT/DSL/USB), Repeater, dan Bridge
 
-### Aturan Penggunaan
-- **Kabel *Straight*:** Dipakai untuk menghubungkan **dua perangkat yang berbeda** (misalnya komputer ke *switch*).
-- **Kabel *Cross*:** Dipakai untuk menghubungkan **dua perangkat yang sama** (misalnya komputer ke komputer).
+Alur Menghidupkan LAN
+1. Instalasi Fisik (Hardware): Menyiapkan kabel UTP, memasang konektor RJ45, dan menguji konektivitas/urutan jalur menggunakan LAN tester.
+2. Konfigurasi ICS (Internet Connection Sharing): Mengatur pembagian koneksi jaringan.
+3. Distribusi Alamat IP: Memastikan perangkat dalam jaringan mendapatkan pengalamatan IP yang sesuai agar bisa saling terhubung.
 
-### Urutan 8 Warna Kabel UTP
-- **Ujung A / Kabel *Straight*:**
+Cerita & Suasana Mudah untuk menghafal mac dan upaya, Mac ibarat NIK dan ip itu alamat)
+
+---
+Rabu, 26 Agustus 2026  Susunan Warna Kabel UTP Straight & Cross
+
+Aturan Penggunaan
+-Kabel Straight:Dipakai untuk menghubungkan dua perangkat yang berbeda (misalnya komputer ke switch).
+-Kabel Cross: Dipakai untuk menghubungkan dua perangkat yang sama (misalnya komputer ke komputer).
+
+Urutan 8 Warna Kabel UTP
+- Ujung A / Kabel Straight
   1. Putih Oranye
   2. Oranye
   3. Putih Hijau
@@ -121,7 +124,7 @@ Pertemuan terakhir di bulan Agustus pada tanggal 26 Agustus mengasah ketelitian 
   6. Hijau
   7. Putih Cokelat
   8. Cokelat
-- **Ujung B Kabel *Cross* (menukar jalur 1–3 dan 2–6):**
+- Ujung B Kabel Cross (menukar jalur 1–3 dan 2–6):
   1. Putih Hijau
   2. Hijau
   3. Putih Oranye
@@ -131,11 +134,13 @@ Pertemuan terakhir di bulan Agustus pada tanggal 26 Agustus mengasah ketelitian 
   7. Putih Cokelat
   8. Cokelat
 
-> **Cerita & Suasana (26 Agustus 2026):** ... *(tulis cerita kecilmu saat menghafal urutan warna kabel UTP—apakah sempat keliru di warna putih/hijau/biru atau mulai hafal polanya)*
+Cerita & Suasana : masih belum hafal banget untuk urutan warna kabel Cross
 
----
+Rabu, 2 September 2026 
+Praktek membuat kabel UTP straight
+Diawali dengan guruku membawa alat dan bahan lalu dibagikan kepada kami dan diberi waktu untuk mengerjakannya dan diberikan RJ45
 
-## 6. Refleksi Akhir Bulan Agustus 2026
-- **Pelajaran Terbesar Bulan Agustus:** ...
-- **Bagian yang Perlu Diulang / Diperdalam:** ...
-- **Benang Merah ke Masa Depan (Kepolisian Siber):** Mengetahui cara jaringan dibagi per wilayah, bagaimana data mengalir lewat kabel atau gelombang, serta bagaimana perangkat dikenali dan dihubungkan menjadi fondasi awal sebelum melangkah ke materi berikutnya di bulan-bulan selanjutnya.
+Rabu 9 September 2026
+Ujian Teori Bab 1
+Rabu 16 September 2026
+Ujian praktek, mengubah kabel straight menjadi cross.... Sayangnya kabelku mati 1 di pin 1
