@@ -20,21 +20,31 @@ Dari Padlet 22 Juli 2026 hal yang ingin kuingat: vibes awal kami, tujuan kami.
 
 Bab 1: Pendahuluan & Jenis Jaringan Dasar
 
-- Tanggal: 5 Agustus 2026
-- Suasana hati / kondisi saat itu: antusias penasaran
-
 Cerita & Catatan Belajar
 Waktu pertama kali menyentuh materi Bab 1 ini, rasanya terkejut karena ya ada istilah asing dan familier seperti IP Address
 
-- Periode: Agustus 2026
 - Titik Berangkat:Padlet pembuka tanggal 22 Juli 2026
 - Sumber Catatan: Modul/web kelas (`s.id/web-tkj`) dan catat jaringan dasar pribadi dan kakak kelas. 
 
-Begitu masuk bulan Agustus 2026, suasananya terasa lebih nyata karena pelajaran Jaringan Dasar berjalan rutin setiap hari Rabu. Dari minggu ke minggu, istilah-istilah yang tadinya cuma terdengar samar mulai punya bentuk dan fungsi yang jelas di kepala.
+Suasananya terasa lebih nyata karena pelajaran Jaringan Dasar berjalan rutin setiap hari Rabu. Dari minggu ke minggu, istilah-istilah yang tadinya cuma terdengar samar mulai punya bentuk dan fungsi yang jelas di kepala.
 
 ---
 
-- Hari,Tanggal: Rabu, 12 Agustus 2026
+Tanggal: 5 Agustus 2026
+Mengenal Layer Jaringan (Model OSI dan TCP/IP)
+
+Di pertemuan pertama bulan September ini, pembahasan mulai menyentuh konsep lapisan jaringan lewat acuan materi kelas (s.id/web-tkj) dan tugas membuat PPT individu 10 slide. Intinya mempelajari bagaimana data dikirim dari satu perangkat ke perangkat lain secara bertahap lewat lapisan-lapisan komunikasi
+
+- Model OSI (7 Lapisan):
+  1. Physical: Pengkodean data fisik dan struktur transmisi bit.
+  2. Data Link: Identifikasi alamat fisik (MAC Address) dan koordinasi bit.
+  3. Network: Penentuan rute (routing) dan pengalamatan logis (IP Address).
+  4. Transport: Pengiriman paket data antaraplikasi (mengenal protokol TCP dan UDP).
+  5. Session: Pengendalian dan pengelolaan sesi komunikasi/koneksi.
+  6. Presentation: Pengaturan format data, enkripsi, dan kompresi.
+  7. Application: Antarmuka langsung antara perangkat lunak/aplikasi dengan jaringan.
+- Model TCP/IP: Ringkasan lapisan praktis yang terdiri dari Network Access, Internet, Transport, dan Application.
+
 K3LH, Akses Materi, Jenis Jaringan & Tren Modern serta akses materi kelas (`s.id/web-tkj`), lalu berlanjut ke struktur jaringan dan cakupan wilayahnya:
 
 Pola & Struktur Jaringan
@@ -48,10 +58,10 @@ Skala Jaringan (PAN, LAN, MAN, WAN)
 
 Tren Lanjutan & Keamanan Dasar
 - GAN (Global Area Network): Gambaran jaringan tanpa batas geografis yang menyatukan berbagai jenis jaringan ke dalam satu ekosistem.
-Cloud Computing, IoT (Internet of Thing) Mulai melihat penerapannya di kehidupan sehari-hari—seperti penyimpanan/layanan daring (*, *e-mail*) dan perangkat terhubung (*smart home*, *smart watering*).
-- **Keamanan Dasar:** Catatan penting bahwa sejak awal jaringan perlu keamanan dasar untuk melindungi **privasi** dan **integritas data**.
+Cloud Computing, IoT (Internet of Thing) Mulai melihat penerapannya di kehidupan sehari-hari—seperti penyimpanan/layanan daring ( Cloud, E-mail ) dan perangkat terhubung (smart home, smart watering).
+- Keamanan Dasar: Catatan penting bahwa sejak awal jaringan perlu keamanan dasar untuk melindungi privasi dan integritas data.
 
-> **Cerita & Suasana (5 Agustus 2026):** ... *(menurutku gampang karena ngafalinnya tinggal pan itu personal atau pribadi lan local man metro atau kota dan wan itu wide atau benua)*
+Cerita & Suasana:menurutku gampang karena ngafalinnya tinggal pan itu personal atau pribadi lan local mro meatauetro atau kota dan wan itu wide atau benua)*
 
 ---
 
